@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pollos Asados Don Cuco | Colonia Obrera, Monterrey</title>
-  <meta name="description" content="Pollos asados al carbón y comida rápida para llevar en la Colonia Obrera, Monterrey. Desde 1987. Pide por WhatsApp y pasa a recoger.">
+  <meta name="description" content="Pollos asados al carbón y comida rápida para llevar en la Colonia Obrera, Monterrey. Desde 1987. Ordena en línea, por WhatsApp o por teléfono y pasa a recoger.">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -19,16 +19,16 @@
       <img src="assets/logo.svg" alt="Logo de Pollos Asados Don Cuco" class="brand-logo">
       <span class="brand-text">
         <strong>Don Cuco</strong>
-        <small>Pollos asados · desde 1987</small>
+        <small>Pollos asados al carbón · desde 1987</small>
       </span>
     </a>
     <nav class="nav" id="nav">
       <a href="#menu">Menú</a>
       <a href="#combos">Combos</a>
       <a href="#historia">Historia</a>
-      <a href="#pedir">Pide y recoge</a>
+      <a href="#pedir">Ordenar</a>
       <a href="#ubicacion">Ubicación</a>
-      <a class="btn btn-wa nav-cta" href="https://wa.me/528112345678?text=Hola%20Don%20Cuco%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener">Pedir ahora</a>
+      <a class="btn btn-primary nav-cta" href="#pedir">Ordenar en línea</a>
     </nav>
     <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -40,13 +40,16 @@
   <section class="hero" id="inicio">
     <div class="container hero-content">
       <p class="kicker">Colonia Obrera · Monterrey, N.L.</p>
-      <h1>Pollos asados <span>al carbón</span></h1>
-      <p class="tagline">El auténtico sabor a carbón de la Obrera, desde 1987. Jugoso por dentro, crujiente por fuera.</p>
+      <h1>El sabor a carbón que une a la familia</h1>
+      <p class="tagline">Pollos asados al carbón, jugosos por dentro y crujientes por fuera, con el marinado secreto de Don Refugio. Desde 1987.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#menu">Ver menú</a>
-        <a class="btn btn-wa" href="https://wa.me/528112345678?text=Hola%20Don%20Cuco%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        <a class="btn btn-primary" href="#pedir">Ordenar en línea</a>
+        <a class="btn btn-ghost" href="#menu">Ver menú</a>
       </div>
       <p class="hero-note">Solo para llevar · Domingo a viernes, 11 am – 9 pm</p>
+    </div>
+    <div class="wave wave-hero" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z" fill="currentColor"/></svg>
     </div>
   </section>
 
@@ -59,7 +62,7 @@
           <h3>Del asador</h3>
           <ul class="menu-list">
             <li>
-              <img src="assets/img/pollo-asado.jpg" alt="Pollo entero asado al carbón" class="thumb">
+              <img src="fotos/Foto1.jpg" alt="Pollo entero asado al carbón" class="thumb">
               <div class="menu-item">
                 <div class="menu-line"><span class="menu-name">Pollo entero</span><span class="dots"></span><span class="price">$180</span></div>
                 <p class="menu-desc">Directo del carbón, con el marinado secreto de la casa.</p>
@@ -102,13 +105,19 @@
           </ul>
         </div>
       </div>
+      <a class="btn btn-outline" href="assets/menu.pdf" download="menu-pollos-don-cuco.pdf">Descargar menú (PDF)</a>
     </div>
   </section>
+
+  <div class="wave wave-crema" aria-hidden="true">
+    <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z" fill="currentColor"/></svg>
+  </div>
 
   <section class="section section-alt" id="combos">
     <div class="container">
       <h2>Combos familiares</h2>
       <p class="section-intro">Para que nadie se quede sin su pieza.</p>
+      <img src="fotos/Foto2.jpg" alt="Paquete familiar completo: pollo asado, papas, ensalada, tortillas y salsas" class="combo-photo">
       <div class="combo-grid">
         <article class="combo-card">
           <h3>Familiar 1</h3>
@@ -129,8 +138,16 @@
     </div>
   </section>
 
+  <div class="wave wave-crema2" aria-hidden="true">
+    <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z" fill="currentColor"/></svg>
+  </div>
+
   <section class="section" id="historia">
     <div class="container historia-grid">
+      <figure class="historia-img">
+        <img src="fotos/Foto3.jpg" alt="Fachada del local de Pollos Asados Don Cuco al atardecer">
+        <figcaption>El local de siempre, en el corazón de la Obrera.</figcaption>
+      </figure>
       <div class="historia-text">
         <h2>El sabor de la Obrera</h2>
         <p>En 1987, cuando la Fundidora de Monterrey cerró sus puertas, Don Refugio González Garza no se rindió: encendió un fuego nuevo. Con años de esfuerzo obrero a cuestas y su pasión por la parrilla, abrió este asador en el corazón de la colonia Obrera.</p>
@@ -142,50 +159,83 @@
           <li><strong>Servicio para llevar eficiente.</strong> Respetamos tu tiempo: tu banquete caliente, rápido y listo para compartir.</li>
         </ul>
       </div>
-      <figure class="historia-img">
-        <img src="assets/img/parrilla.jpg" alt="Asado al carbón en la parrilla">
-        <figcaption>Carbón de verdad, todos los días.</figcaption>
-      </figure>
     </div>
   </section>
 
+  <div class="wave wave-crema" aria-hidden="true">
+    <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z" fill="currentColor"/></svg>
+  </div>
+
   <section class="section section-alt" id="pedir">
     <div class="container">
-      <h2>Pide y recoge</h2>
+      <h2>Ordena para llevar</h2>
       <div class="steps">
         <div class="step">
           <span class="step-num">1</span>
           <h3>Haz tu pedido</h3>
-          <p>Por WhatsApp o llamada al <a href="tel:+528112345678">81 1234 5678</a>, o directo en el mostrador.</p>
+          <p>En línea aquí abajo, por WhatsApp o por teléfono.</p>
         </div>
         <div class="step">
           <span class="step-num">2</span>
           <h3>Lo preparamos</h3>
-          <p>Sale del carbón caliente, empacado para llevar.</p>
+          <p>Sale del carbón caliente, listo en unos 30 minutos.</p>
         </div>
         <div class="step">
           <span class="step-num">3</span>
           <h3>Pasa a recoger</h3>
-          <p>En Agustín Melgar, entre Adolfo Prieto e Isaac Garza. Sin filas ni esperas largas.</p>
+          <p>En Agustín Melgar, entre Adolfo Prieto e Isaac Garza.</p>
         </div>
       </div>
-      <div class="pedir-info">
-        <div class="info-card">
-          <h3>Horario</h3>
-          <p>Domingo a viernes<br>11:00 am – 9:00 pm</p>
-          <p class="info-note">Sábados cerrado</p>
+
+      <div class="pedido-grid">
+        <div class="pedido-form-card">
+          <form id="pedido-form" novalidate>
+            <h3>Tu pedido en línea</h3>
+            <div class="form-row">
+              <label>Nombre *<input type="text" name="nombre" id="f-nombre" required autocomplete="name"></label>
+              <label>Teléfono *<input type="tel" name="telefono" id="f-telefono" required autocomplete="tel" placeholder="81 0000 0000"></label>
+            </div>
+            <label class="form-full">Email (opcional, para tu confirmación)<input type="email" name="email" id="f-email" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
+            <fieldset>
+              <legend>Elige tus productos</legend>
+              <div id="pedido-productos"></div>
+            </fieldset>
+            <label class="form-full">Notas para tu pedido<textarea name="notas" id="f-notas" rows="2" placeholder="Ej. sin cebolla, salsa extra, pollo bien dorado…"></textarea></label>
+            <div class="form-total">Total a pagar: <strong id="pedido-total">$0</strong></div>
+            <p class="form-error" id="form-error" hidden>Revisa tu nombre, teléfono y elige al menos un producto.</p>
+            <button class="btn btn-primary" type="submit">Enviar pedido</button>
+          </form>
+          <div class="confirmacion" id="pedido-confirmacion" hidden>
+            <h3>¡Pedido recibido!</h3>
+            <p id="conf-texto"></p>
+            <p id="conf-correo" class="conf-correo"></p>
+            <p class="conf-total" id="conf-total"></p>
+            <button class="btn btn-outline" id="conf-otro" type="button">Hacer otro pedido</button>
+          </div>
         </div>
-        <div class="info-card">
-          <h3>Formas de pago</h3>
-          <p>Efectivo · Tarjeta · Transferencia</p>
-        </div>
-        <div class="info-card info-cta">
-          <h3>¿Se te antojó?</h3>
-          <a class="btn btn-wa" href="https://wa.me/528112345678?text=Hola%20Don%20Cuco%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener">Pedir por WhatsApp</a>
-        </div>
+        <aside class="pedido-lateral">
+          <div class="info-card">
+            <h3>¿Prefieres hablar?</h3>
+            <a class="btn btn-wa" id="wa-pedido" href="https://wa.me/528112345678?text=Hola%20Don%20Cuco%2C%20quiero%20hacer%20un%20pedido%20para%20recoger" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+528112345678">Llamar · 81 1234 5678</a>
+          </div>
+          <div class="info-card">
+            <h3>Horario</h3>
+            <p>Domingo a viernes<br>11:00 am – 9:00 pm</p>
+            <p class="info-note">Sábados cerrado</p>
+          </div>
+          <div class="info-card">
+            <h3>Formas de pago</h3>
+            <p>Efectivo · Tarjeta · Transferencia</p>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
+
+  <div class="wave wave-crema2" aria-hidden="true">
+    <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z" fill="currentColor"/></svg>
+  </div>
 
   <section class="section" id="ubicacion">
     <div class="container ubicacion-grid">
@@ -202,8 +252,8 @@
         <h2>Síguenos</h2>
         <p class="section-intro">Entérate de promociones y novedades.</p>
         <div class="social-row">
-          <a class="btn btn-social" href="https://www.facebook.com/Pollos_DonCuco_Mty" target="_blank" rel="noopener">Facebook · @Pollos_DonCuco_Mty</a>
-          <a class="btn btn-social" href="https://www.instagram.com/Pollos_DonCuco_Mty" target="_blank" rel="noopener">Instagram · @Pollos_DonCuco_Mty</a>
+          <a class="btn btn-outline" href="https://www.facebook.com/Pollos_DonCuco_Mty" target="_blank" rel="noopener">Facebook · @Pollos_DonCuco_Mty</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/Pollos_DonCuco_Mty" target="_blank" rel="noopener">Instagram · @Pollos_DonCuco_Mty</a>
         </div>
       </div>
     </div>
